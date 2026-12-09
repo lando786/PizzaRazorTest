@@ -16,7 +16,7 @@ public sealed class PizzaCrudUiTests : SeleniumTestBase
     public Task List_ShowsSeededPizzasAndAddAction() =>
         CaptureDiagnosticsOnFailureAsync(nameof(List_ShowsSeededPizzasAndAddAction), () =>
         {
-            NavigateTo(string.Empty);
+            NavigateTo("Pizzas");
             WaitForList();
 
             Assert.Contains(FindAllByTestIdPrefix("pizza-name-"), element => element.Text == "Margherita");
